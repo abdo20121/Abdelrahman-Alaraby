@@ -102,4 +102,5 @@ I believe that continuous learning and clean, maintainable code are the keys to 
 - 💻 GitHub: https://github.com/abdo20121
 - 🌐 Portfolio: Coming Soon...
 - 💼 LinkedIn: Coming Soon...
-- 
+
+Strive for excellence, keep learning, and always be grateful. Alhamdulillah for everything. 🤍"
